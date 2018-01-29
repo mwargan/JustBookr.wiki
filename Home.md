@@ -4,5 +4,5 @@ Welcome to the JustBookr wiki!
 - [ ] Complete all GET requests from front-end
 - [ ] Complete all controllers and create migrations
 
-#Table of Contents
+# Table of Contents
 - API
